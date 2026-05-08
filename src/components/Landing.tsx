@@ -29,13 +29,17 @@ export default function Landing() {
           </a>
           <nav className="hidden md:flex gap-8 text-sm text-muted-foreground">
             <a href="#servicos" className="hover:text-foreground transition">Serviços</a>
-            <a href="#projetos" className="hover:text-foreground transition">Projetos</a>
             <a href="#planos" className="hover:text-foreground transition">Planos</a>
             <a href="#contato" className="hover:text-foreground transition">Contato</a>
           </nav>
-          <a href={WHATSAPP} className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-primary text-primary-foreground text-sm font-semibold hover:scale-105 transition">
-            <MessageCircle className="w-4 h-4" /> WhatsApp
-          </a>
+          <div className="flex items-center gap-3">
+            <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="inline-flex items-center justify-center w-10 h-10 rounded-xl glass-strong hover:scale-105 transition">
+              <Instagram className="w-4 h-4" />
+            </a>
+            <a href={WHATSAPP} className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-primary text-primary-foreground text-sm font-semibold hover:scale-105 transition">
+              <MessageCircle className="w-4 h-4" /> WhatsApp
+            </a>
+          </div>
         </div>
       </header>
 
@@ -141,40 +145,15 @@ export default function Landing() {
         </div>
       </section>
 
-      {/* PROJECTS */}
+      {/* PROJECTS CTA */}
       <section id="projetos" className="py-24 relative">
-        <div className="mx-auto max-w-7xl px-6">
-          <motion.div {...fadeUp} className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-bold">Projetos que <span className="text-gradient">geram resultado</span></h2>
-            <p className="mt-4 text-muted-foreground">Uma amostra do que posso criar para o seu negócio.</p>
-          </motion.div>
-          <div className="grid md:grid-cols-3 gap-6">
-            {[
-              { hue: 230, title: "Restaurante Premium", tag: "Delivery" },
-              { hue: 295, title: "Lançamento Curso", tag: "Infoproduto" },
-              { hue: 200, title: "Loja de Tênis", tag: "E-commerce" },
-              { hue: 270, title: "Clínica Estética", tag: "Serviços" },
-              { hue: 250, title: "Evento VIP", tag: "Inscrição" },
-              { hue: 320, title: "Imobiliária", tag: "Captação" },
-            ].map((p, i) => (
-              <motion.div key={i} {...fadeUp} transition={{ ...fadeUp.transition, delay: i * 0.05 }}
-                className="group relative aspect-[4/5] rounded-2xl overflow-hidden glass cursor-pointer">
-                <div className="absolute inset-0 transition-transform duration-700 group-hover:scale-110"
-                  style={{ background: `radial-gradient(circle at 30% 30%, oklch(0.7 0.25 ${p.hue}), oklch(0.2 0.05 ${p.hue}))` }} />
-                <div className="absolute inset-0 grid-bg opacity-30" />
-                <div className="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-black/80 to-transparent">
-                  <span className="text-xs text-primary font-semibold">{p.tag}</span>
-                  <h3 className="text-xl font-bold mt-1">{p.title}</h3>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-          <div className="text-center mt-12">
-            <a href={INSTAGRAM} className="inline-flex items-center gap-2 px-6 py-3 rounded-xl glass-strong font-semibold hover:scale-105 transition">
-              <Instagram className="w-4 h-4" /> Ver mais no Instagram
-            </a>
-          </div>
-        </div>
+        <motion.div {...fadeUp} className="mx-auto max-w-3xl px-6 text-center">
+          <h2 className="text-3xl md:text-5xl font-bold">Veja meus <span className="text-gradient">projetos</span></h2>
+          <p className="mt-4 text-muted-foreground">Acompanhe no Instagram todos os sites que já entreguei.</p>
+          <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-gradient-primary text-primary-foreground font-bold glow hover:scale-105 transition">
+            <Instagram className="w-5 h-5" /> Ver Projetos
+          </a>
+        </motion.div>
       </section>
 
       {/* PLANS */}
