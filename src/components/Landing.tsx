@@ -6,7 +6,7 @@ import {
 import heroMockup from "@/assets/hero-mockup.png";
 
 const WHATSAPP = "https://wa.me/5500000000000";
-const INSTAGRAM = "https://instagram.com/";
+const INSTAGRAM = "https://instagram.com/boostpage";
 
 const fadeUp = {
   initial: { opacity: 0, y: 30 },
@@ -25,7 +25,7 @@ export default function Landing() {
             <span className="w-8 h-8 rounded-lg bg-gradient-primary glow flex items-center justify-center">
               <Sparkles className="w-4 h-4 text-primary-foreground" />
             </span>
-            NeonSites
+            Boostpage
           </a>
           <nav className="hidden md:flex gap-8 text-sm text-muted-foreground">
             <a href="#servicos" className="hover:text-foreground transition">Serviços</a>
@@ -259,7 +259,7 @@ export default function Landing() {
           </a>
           <div className="mt-8">
             <a href={INSTAGRAM} className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition">
-              <Instagram className="w-4 h-4" /> @neonsites
+              <Instagram className="w-4 h-4" /> @boostpage
             </a>
           </div>
         </motion.div>
@@ -269,7 +269,7 @@ export default function Landing() {
         <div className="mx-auto max-w-7xl px-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
           <div className="flex items-center gap-2">
             <span className="w-6 h-6 rounded-md bg-gradient-primary" />
-            <span className="font-semibold text-foreground">NeonSites</span>
+            <span className="font-semibold text-foreground">Boostpage</span>
           </div>
           <p>© {new Date().getFullYear()} — Sites criados para vender.</p>
         </div>
