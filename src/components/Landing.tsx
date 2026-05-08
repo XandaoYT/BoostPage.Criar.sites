@@ -6,7 +6,7 @@ import {
 import heroMockup from "@/assets/hero-mockup.png";
 
 const WHATSAPP = "https://wa.me/5500000000000";
-const INSTAGRAM = "https://instagram.com/boostpage";
+const INSTAGRAM = "https://instagram.com/xandao.boostpage";
 
 const fadeUp = {
   initial: { opacity: 0, y: 30 },
@@ -259,7 +259,7 @@ export default function Landing() {
           </a>
           <div className="mt-8">
             <a href={INSTAGRAM} className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition">
-              <Instagram className="w-4 h-4" /> @boostpage
+              <Instagram className="w-4 h-4" /> @xandao.boostpage
             </a>
           </div>
         </motion.div>
