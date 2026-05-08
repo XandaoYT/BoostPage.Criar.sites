@@ -5,8 +5,8 @@ import {
 } from "lucide-react";
 import heroMockup from "@/assets/hero-mockup.png";
 
-const WHATSAPP = "https://wa.me/5500000000000";
-const INSTAGRAM = "https://instagram.com/xandao.boostpage";
+const WHATSAPP = "https://wa.me/5512996604978";
+const INSTAGRAM = "https://www.instagram.com/xandao.boostpage/";
 
 const fadeUp = {
   initial: { opacity: 0, y: 30 },
@@ -167,15 +167,15 @@ export default function Landing() {
           <div className="grid md:grid-cols-3 gap-6">
             {[
               {
-                name: "Básico", price: "297", featured: false, cta: "EU QUERO ESSE",
+                name: "Básico", price: "299", featured: false, cta: "EU QUERO ESSE",
                 features: ["Landing page simples", "Botão WhatsApp", "100% responsivo", "Até 3 seções", "Entrega em 3 dias"],
               },
               {
-                name: "Profissional", price: "697", featured: true, cta: "MAIS ESCOLHIDO",
+                name: "Profissional", price: "699", featured: true, cta: "MAIS ESCOLHIDO",
                 features: ["Design premium", "Animações avançadas", "Integração Instagram", "Múltiplas seções", "SEO básico", "Formulário de contato"],
               },
               {
-                name: "Gestão", price: "1.297", featured: false, cta: "QUERO VENDER MAIS",
+                name: "Gestão", price: "1.299", featured: false, cta: "QUERO VENDER MAIS",
                 features: ["Tudo do Profissional", "Atualizações mensais", "Suporte prioritário", "Gestão de conteúdo", "Hospedagem inclusa", "Análise de métricas"],
               },
             ].map((p, i) => (
