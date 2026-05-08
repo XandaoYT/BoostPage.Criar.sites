@@ -5,7 +5,7 @@ import {
 } from "lucide-react";
 import heroMockup from "@/assets/hero-mockup.png";
 
-const WHATSAPP = "https://wa.me/5512996604978";
+const WHATSAPP = "https://wa.me/5512996604978/";
 const INSTAGRAM = "https://www.instagram.com/xandao.boostpage/";
 
 const fadeUp = {
