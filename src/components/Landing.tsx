@@ -29,13 +29,17 @@ export default function Landing() {
           </a>
           <nav className="hidden md:flex gap-8 text-sm text-muted-foreground">
             <a href="#servicos" className="hover:text-foreground transition">Serviços</a>
-            <a href="#projetos" className="hover:text-foreground transition">Projetos</a>
             <a href="#planos" className="hover:text-foreground transition">Planos</a>
             <a href="#contato" className="hover:text-foreground transition">Contato</a>
           </nav>
-          <a href={WHATSAPP} className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-primary text-primary-foreground text-sm font-semibold hover:scale-105 transition">
-            <MessageCircle className="w-4 h-4" /> WhatsApp
-          </a>
+          <div className="flex items-center gap-3">
+            <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="inline-flex items-center justify-center w-10 h-10 rounded-xl glass-strong hover:scale-105 transition">
+              <Instagram className="w-4 h-4" />
+            </a>
+            <a href={WHATSAPP} className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-primary text-primary-foreground text-sm font-semibold hover:scale-105 transition">
+              <MessageCircle className="w-4 h-4" /> WhatsApp
+            </a>
+          </div>
         </div>
       </header>
 
